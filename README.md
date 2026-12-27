@@ -28,6 +28,7 @@ Python 3.10–3.12 is supported. A CPU TensorFlow installation is sufficient; GP
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 python -m pip install -r requirements.txt
+python -m pip install -e .
 ```
 
 ## Prepare, train, and evaluate
